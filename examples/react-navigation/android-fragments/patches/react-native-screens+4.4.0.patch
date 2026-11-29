@@ -1,5 +1,5 @@
 diff --git a/node_modules/react-native-screens/android/build.gradle b/node_modules/react-native-screens/android/build.gradle
-index cafe2da..26f1a23 100644
+index 909ba77..6d6b85d 100644
 --- a/node_modules/react-native-screens/android/build.gradle
 +++ b/node_modules/react-native-screens/android/build.gradle
 @@ -5,7 +5,7 @@ buildscript {
