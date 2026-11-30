@@ -15,7 +15,10 @@ interface UnsafeActionEvent {
 const NAVIGATION_START_TIMEOUT = 1000
 const NAVIGATION_COMPLETE_TIMEOUT = 100
 
-export type NavigationContainerOrRef = NavigationContainerRef<ReactNavigation.RootParamList> | NavigationContainerRefWithCurrent<ReactNavigation.RootParamList>
+// any route list is accepted so that refs typed with an app's own ReactNavigation.RootParamList still match
+type AnyParamList = any
+
+export type NavigationContainerOrRef = NavigationContainerRef<AnyParamList> | NavigationContainerRefWithCurrent<AnyParamList>
 
 export class NavigationTracker {
   private currentNavigationSpan?: Span
@@ -73,7 +76,7 @@ export class NavigationTracker {
   }
 
   configure (navigationContainerRef: NavigationContainerOrRef) {
-    const navigationContainer = (navigationContainerRef as NavigationContainerRefWithCurrent<ReactNavigation.RootParamList>).current || navigationContainerRef
+    const navigationContainer = (navigationContainerRef as NavigationContainerRefWithCurrent<AnyParamList>).current || navigationContainerRef
 
     // set the initial route if it exists
     if (navigationContainer.isReady()) {
