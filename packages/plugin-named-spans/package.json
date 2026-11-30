@@ -1,6 +1,6 @@
 {
   "name": "@bugsnag/plugin-named-spans",
-  "version": "4.0.0",
+  "version": "4.0.1",
   "description": "BugSnag performance plugin for tracking spans by name",
   "homepage": "https://www.bugsnag.com/",
   "license": "MIT",
@@ -22,7 +22,7 @@
     "@bugsnag/core-performance": "*"
   },
   "devDependencies": {
-    "@bugsnag/core-performance": "^4.0.0"
+    "@bugsnag/core-performance": "^4.0.1"
   },
   "type": "module",
   "main": "dist/index.js",
