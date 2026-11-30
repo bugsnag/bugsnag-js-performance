@@ -1,6 +1,6 @@
 {
   "name": "@bugsnag/plugin-react-performance",
-  "version": "4.0.0",
+  "version": "4.0.1",
   "description": "BugSnag performance monitoring",
   "homepage": "https://www.bugsnag.com/",
   "license": "MIT",
@@ -19,7 +19,7 @@
     "url": "https://github.com/bugsnag/bugsnag-js-performance/issues"
   },
   "devDependencies": {
-    "@bugsnag/browser-performance": "^4.0.0",
+    "@bugsnag/browser-performance": "^4.0.1",
     "@testing-library/jest-dom": "^6.6.3",
     "@testing-library/react": "^16.2.0",
     "react": "^18.0.0",

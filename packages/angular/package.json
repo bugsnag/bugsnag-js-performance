@@ -1,6 +1,6 @@
 {
   "name": "@bugsnag/angular-performance",
-  "version": "4.0.0",
+  "version": "4.0.1",
   "description": "BugSnag performance monitoring for angular applications",
   "homepage": "https://www.bugsnag.com/",
   "license": "MIT",
