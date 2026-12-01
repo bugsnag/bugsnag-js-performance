@@ -1,6 +1,6 @@
 {
     "name": "@bugsnag/plugin-react-navigation-performance",
-    "version": "4.0.0",
+    "version": "4.0.1",
     "description": "BugSnag performance monitoring for @react-navigation/native",
     "homepage": "https://www.bugsnag.com/",
     "license": "MIT",
@@ -19,8 +19,8 @@
         "url": "https://github.com/bugsnag/bugsnag-js-performance/issues"
     },
     "devDependencies": {
-        "@bugsnag/core-performance": "^4.0.0",
-        "@bugsnag/react-native-performance": "^4.0.0",
+        "@bugsnag/core-performance": "^4.0.1",
+        "@bugsnag/react-native-performance": "^4.0.1",
         "@react-native/babel-preset": "^0.74.0",
         "@react-navigation/native": "^7.5.2",
         "@react-navigation/native-stack": "^7.21.1",
