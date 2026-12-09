@@ -10,7 +10,9 @@
     "build:cdn": "lerna run --stream build:cdn",
     "cdn-upload": "./bin/cdn-upload",
     "clean": "rm -f build/* && lerna run --stream --parallel clean",
+    "version": "node bin/update-peer-dependencies.mjs",
     "test:lint": "eslint --max-warnings=0 .",
+    "test:peer-dependencies": "node bin/update-peer-dependencies.mjs --check",
     "test:unit": "jest",
     "test:coverage": "jest --coverage",
     "test:test-container-registry-login": "aws ecr get-login-password --profile=opensource --region=us-west-1 | docker login --username AWS --password-stdin 855461928731.dkr.ecr.us-west-1.amazonaws.com"

@@ -1,5 +1,11 @@
 # Changelog
 
+## [Unreleased]
+
+### Changed
+
+- Automatically update `@bugsnag/*` peer dependency ranges when releasing a new major version, and check them in CI
+
 ## [v4.0.1] (2026-11-30)
 
 ### Fixed
