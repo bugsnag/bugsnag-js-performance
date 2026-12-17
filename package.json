@@ -52,7 +52,10 @@
     "ws@^8": "^8.23.0",
     "terser": "^5.51.3",
     "fast-xml-parser": "^5.12.1",
-    "glob@^13": "^14.0.6"
+    "glob@^13": "^14.0.6",
+    "semver@^5": "^5.7.3",
+    "semver@^6": "^6.3.2",
+    "semver@^7": "$semver"
   },
   "engines": {
   "node": "^20.17.0 || >=22.9.0"
@@ -91,7 +94,7 @@
     "react-native": "0.74.4",
     "react-test-renderer": "18.2.0",
     "rollup": "^4.22.4",
-    "semver": "^7.5.3",
+    "semver": "^7.8.6",
     "ts-jest": "^29.1.1",
     "typescript": "^5.2.2"
   }
