@@ -21,6 +21,18 @@ graph TD;
 - create a pull request from your release branch to the `main` branch entitled "Release vX.Y.Z"
 - get the release reviewed – all code changes should have been reviewed already, this should be a review of the integration of all changes to be shipped and the updates to the changelog
 - consider shipping a [prerelease](#prereleases) to aid testing the release
+- if this is a major release, see [Major releases](#major-releases-x00) for how peer dependencies are updated
+
+#### Major releases (X.0.0)
+
+`lerna version` updates `version`, `dependencies` and `devDependencies`, but it does **not** update `peerDependencies`. A `^X.0.0` peer range accepts every minor and patch release, so stale ranges only break things on a major bump: users installing a vX plugin alongside vX of the core SDK get npm `ERESOLVE` errors.
+
+This is now automated, so no follow-up patch release is needed.
+
+- The root `version` script runs [`bin/update-peer-dependencies.mjs`](../bin/update-peer-dependencies.mjs). `lerna version` runs it after it bumps the package versions and before it updates `package-lock.json` and makes the version commit. It rewrites every caret `@bugsnag/*` peer range that no longer matches the new version to `^X.0.0` (or `^X.0.0-0` for a premajor), and stages the files so the change goes into the version commit. Ranges such as `*` or `>= X.0.0` are left alone.
+- CI runs `npm run test:peer-dependencies`, which fails if any caret `@bugsnag/*` peer range does not match the version in `lerna.json`.
+
+You do not need to change the peer ranges on the release branch.Afterwards, check on GitHub that the `vX.0.0` commit changes the peer ranges in the plugin `package.json` files.
 
 Once the pull request has been approved:
 
