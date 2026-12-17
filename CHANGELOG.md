@@ -1,5 +1,11 @@
 # Changelog
 
+## [Unreleased]
+
+### Added
+
+- `@bugsnag/react-router-performance`: support React Router v7 (`react-router-dom` peer dependency is now `^6.0.0 || ^7.0.0`). The CDN build bundles React Router's route matching, so it is about 35 KB larger (minified)
+
 ## [v4.0.1] (2026-11-30)
 
 ### Fixed
