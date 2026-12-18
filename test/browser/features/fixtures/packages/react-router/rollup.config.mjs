@@ -33,7 +33,14 @@ export default {
   ...baseConfig,
   input: 'src/index.jsx',
   plugins: [
-    nodeResolve({ browser: true, jail: path.resolve(`${__dirname}/../..`), extensions: ['.mjs', '.js', '.json', '.node', '.jsx'] }),
+    nodeResolve({
+      browser: true,
+      jail: path.resolve(`${__dirname}/../..`),
+      extensions: ['.mjs', '.js', '.json', '.node', '.jsx'],
+      // resolve react-router-dom from this fixture for every import, including
+      // the plugin's, so the plugin is tested against this fixture's version
+      dedupe: ['react-router-dom']
+    }),
     babel({ 
       babelHelpers: 'bundled',
       presets: ['@babel/preset-react'],

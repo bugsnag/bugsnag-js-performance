@@ -4,7 +4,8 @@
 
 ### Added
 
-- `@bugsnag/react-router-performance`: support React Router v7 (`react-router-dom` peer dependency is now `^6.0.0 || ^7.0.0`). The CDN build bundles React Router's route matching, so it is about 35 KB larger (minified)
+- `@bugsnag/react-router-performance`: support React Router v7 (`react-router-dom` peer dependency is now `^6.0.0 || ^7.0.0`).
+- `@bugsnag/react-router-performance`: the CDN build now matches routes with React Router v7.18's `matchPath`, which rejects route patterns with more than 12 optional segments.
 
 ## [v4.0.1] (2026-11-30)
 
