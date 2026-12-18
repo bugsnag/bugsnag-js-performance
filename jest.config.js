@@ -70,6 +70,7 @@ module.exports = {
     {
       displayName: 'react-router',
       testMatch: ['<rootDir>/packages/react-router/**/*.test.ts'],
+      setupFiles: ['<rootDir>/jest/setup/react-router.ts'],
       ...defaultModuleConfig
     },
     {
