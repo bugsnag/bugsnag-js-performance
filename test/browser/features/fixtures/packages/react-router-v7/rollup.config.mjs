@@ -54,5 +54,12 @@ export default {
       },
     })
   ],
+  onLog (level, log, handler) {
+    // react router 7 marks some modules with "use client", which only matters
+    // to React Server Components; rollup ignores it and warns
+    if (log.code === 'MODULE_LEVEL_DIRECTIVE' && log.message.includes('"use client"')) return
+
+    baseConfig.onLog(level, log, handler)
+  },
   ...(isCdnBuild ? cdnConfig : {})
 }
