@@ -22,10 +22,10 @@
   },
   "peerDependencies": {
     "@bugsnag/browser-performance": "*",
-    "react-router-dom": "^6.0.0"
+    "react-router-dom": "^6.0.0 || ^7.0.0"
   },
   "devDependencies": {
-    "react-router-dom": "^6.30.6"
+    "react-router-dom": "^7.18.3"
   },
   "type": "module",
   "main": "dist/index.js",

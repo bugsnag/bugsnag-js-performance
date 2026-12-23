@@ -14,10 +14,9 @@
     "@bugsnag/react-router-performance": "file:../../packages/react-router",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
-    "react-router-dom": "^6.22.0"
+    "react-router-dom": "^7.18.3"
   },
   "overrides": {
-    "@remix-run/router": "1.23.2",
     "postcss": "^8.5.18",
     "minimatch": "^11.0.1",
     "esbuild": "^0.28.1",

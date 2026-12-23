@@ -1,9 +1,21 @@
 import fs from 'fs'
+import { fileURLToPath } from 'url'
 import terser from '@rollup/plugin-terser'
 import replace from '@rollup/plugin-replace'
 import commonjs from '@rollup/plugin-commonjs'
 import typescript from '@rollup/plugin-typescript'
 import nodeResolve from '@rollup/plugin-node-resolve'
+
+// in the CDN build, take matchPath from a local copy of react-router's
+// matchPath instead of bundling react-router-dom (see cdn/match-path.js)
+const cdnMatchPath = {
+  name: 'cdn-match-path',
+  resolveId (source) {
+    return source === 'react-router-dom'
+      ? fileURLToPath(new URL('./cdn/match-path.js', import.meta.url))
+      : null
+  }
+}
 
 // the built files for the CDN go in the top-level 'build' directory so they
 // can't accidentally be uploaded to NPM somehow
@@ -39,6 +51,7 @@ export default {
     },
   ],
   plugins: [
+    cdnMatchPath,
     replace({
       preventAssignment: true,
       values: { __VERSION__: packageJson.version },
