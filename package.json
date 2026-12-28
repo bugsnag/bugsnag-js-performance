@@ -16,7 +16,7 @@
     "test:test-container-registry-login": "aws ecr get-login-password --profile=opensource --region=us-west-1 | docker login --username AWS --password-stdin 855461928731.dkr.ecr.us-west-1.amazonaws.com"
   },
   "overrides": {
-    "axios": "^1.16.0",
+    "axios": "^1.22.0",
     "react-router": "^7.18.3",
     "react-router-dom": "^7.18.3",
     "react-dom": "18.2.0",
